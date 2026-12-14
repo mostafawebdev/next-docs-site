@@ -1,0 +1,21 @@
+{
+  "name": "next-docs-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/build-search-index.mjs",
+    "build": "next build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "marked": "^12.0.2",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.2"
+  },
+  "type": "module"
+}
